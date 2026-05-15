@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --dash-bg: #f3f4f6;
+  --dash-surface: #ffffff;
+  --dash-text: #111827;
+  --dash-muted: #6b7280;
+  --dash-yellow: #fbbf24;
+  --dash-yellow-dark: #f59e0b;
+}
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--dash-bg);
+  color: var(--dash-text);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+@keyframes dash-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.dash-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: dash-marquee 45s linear infinite;
+}
+
+.dash-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.dash-card-thumb {
+  background-size: 200% 200%;
+  background-image: linear-gradient(
+    125deg,
+    rgba(251, 191, 36, 0.35) 0%,
+    rgba(99, 102, 241, 0.45) 40%,
+    rgba(236, 72, 153, 0.35) 70%,
+    rgba(56, 189, 248, 0.4) 100%
+  );
+}

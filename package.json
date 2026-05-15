@@ -1,0 +1,36 @@
+{
+  "name": "codef",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -k -n web,api -c cyan,magenta \"next dev\" \"node app/backend/server.js\"",
+    "dev:next": "next dev",
+    "dev:api": "node app/backend/server.js",
+    "seed": "node app/backend/seed.js",
+    "build": "next build",
+    "start": "next start",
+    "start:all": "concurrently -k -n web,api -c cyan,magenta \"next start\" \"node app/backend/server.js\"",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "axios": "^1.16.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.6.2",
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "concurrently": "^9.2.1",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}
